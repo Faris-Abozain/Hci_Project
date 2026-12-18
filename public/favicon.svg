@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Campus Flow">
+  <defs>
+    <linearGradient id="cf-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1" />
+      <stop offset="1" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#cf-gradient)" />
+  <path d="M32 15 11 25.5 32 36l21-10.5L32 15Z" fill="#ffffff" />
+  <path d="M19.5 31.2V41c0 3.4 5.6 6.2 12.5 6.2S44.5 44.4 44.5 41v-9.8L32 37.5l-12.5-6.3Z" fill="#ffffff" opacity="0.86" />
+  <path d="M53 25.5v11" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+</svg>
