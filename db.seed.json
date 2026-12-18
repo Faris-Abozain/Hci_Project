@@ -1,0 +1,233 @@
+{
+  "profile": [
+    {
+      "id": 1,
+      "name": "Omar Khaled",
+      "email": "omar.khaled@campusflow.app",
+      "university": "Cairo University",
+      "major": "Computer Science",
+      "year": "3rd Year",
+      "bio": "Computer science student who enjoys building web apps, breaking down big projects into small tasks, and keeping everything neatly organized.",
+      "avatarColor": "indigo",
+      "theme": "light",
+      "joinedAt": "2026-09-01T08:00:00.000Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Data Structures & Algorithms",
+      "code": "CS201",
+      "instructor": "Dr. Sarah Mitchell",
+      "description": "Core data structures — arrays, linked lists, stacks, queues, trees, graphs and hash tables — plus algorithmic analysis of complexity, sorting, searching and dynamic programming.",
+      "createdAt": "2026-09-02T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Database Systems",
+      "code": "CS305",
+      "instructor": "Prof. Daniel Okafor",
+      "description": "Relational data modelling, SQL, normalization, transactions, indexing and query optimisation, with a hands-on introduction to NoSQL stores.",
+      "createdAt": "2026-09-02T09:10:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Web Development",
+      "code": "CS310",
+      "instructor": "Dr. Emily Chen",
+      "description": "Modern full-stack web development with semantic HTML, responsive CSS, JavaScript, React and REST APIs, ending in a team capstone project.",
+      "createdAt": "2026-09-02T09:20:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Artificial Intelligence",
+      "code": "CS401",
+      "instructor": "Dr. Omar Haddad",
+      "description": "Search, knowledge representation, probabilistic reasoning and the foundations of machine learning, with weekly Python labs on real datasets.",
+      "createdAt": "2026-09-02T09:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Software Engineering",
+      "code": "SE300",
+      "instructor": "Dr. Laura Bennett",
+      "description": "The software lifecycle: requirements, architecture, design patterns, testing, version control and agile teamwork on a semester-long project.",
+      "createdAt": "2026-09-02T09:40:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "Computer Networks",
+      "code": "CS330",
+      "instructor": "Dr. Mina Farouk",
+      "description": "Layered network models, TCP/IP, routing, reliable transport and an introduction to network security and socket programming.",
+      "createdAt": "2026-09-02T09:50:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Lab 7 – Binary Search Trees",
+      "description": "Implement insert, delete and in-order traversal for an unbalanced BST, then compare its height against a balanced tree on sorted input.",
+      "courseId": 1,
+      "dueDate": "2026-12-14",
+      "priority": "high",
+      "status": "in_progress",
+      "createdAt": "2026-12-08T10:15:00.000Z",
+      "updatedAt": "2026-12-17T18:20:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Assignment 3 – Graph Traversal",
+      "description": "Solve the six shortest-path and topological-sort problems from the problem sheet and submit the written solutions with complexity proofs.",
+      "courseId": 1,
+      "dueDate": "2026-12-22",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-12-11T14:00:00.000Z",
+      "updatedAt": "2026-12-16T10:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Quiz 4 – Normalization & ER Modelling",
+      "description": "Revise 1NF–BCNF decomposition, functional dependencies and converting ER diagrams into relational schemas. Chapters 7 and 8.",
+      "courseId": 2,
+      "dueDate": "2026-12-19",
+      "priority": "medium",
+      "status": "in_progress",
+      "createdAt": "2026-12-10T09:30:00.000Z",
+      "updatedAt": "2026-12-18T08:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Project Proposal – Library Management System",
+      "description": "Write a one-page proposal describing the entities, relationships and the five main queries the database should support.",
+      "courseId": 2,
+      "dueDate": "2026-12-28",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-12-12T11:20:00.000Z",
+      "updatedAt": "2026-12-15T13:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Final Project – Sprint 2 Review",
+      "description": "Ship the course-planner dashboard for the team capstone, record a five-minute walkthrough and prepare answers for the review questions.",
+      "courseId": 3,
+      "dueDate": "2026-12-21",
+      "priority": "high",
+      "status": "in_progress",
+      "createdAt": "2026-12-05T08:45:00.000Z",
+      "updatedAt": "2026-12-17T21:10:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Reading Response – Responsive Design Patterns",
+      "description": "Summarize the article on mobile-first layouts and give two examples of when a CSS Grid layout beats Flexbox.",
+      "courseId": 3,
+      "dueDate": "2026-12-13",
+      "priority": "low",
+      "status": "completed",
+      "createdAt": "2026-12-03T12:00:00.000Z",
+      "updatedAt": "2026-12-13T16:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Lab 5 – CSS Grid Portfolio",
+      "description": "Build a responsive three-section portfolio page using CSS Grid, custom properties and a single media query.",
+      "courseId": 3,
+      "dueDate": "2026-12-10",
+      "priority": "low",
+      "status": "completed",
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-11T09:15:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Problem Set 4 – Bayesian Networks",
+      "description": "Compute exact inference by variable elimination on the four networks from the handout and show each factor table.",
+      "courseId": 4,
+      "dueDate": "2026-12-20",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-12-09T15:40:00.000Z",
+      "updatedAt": "2026-12-16T17:40:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Midterm Exam – Search & Adversarial Games",
+      "description": "Covers BFS, DFS, A* heuristics, minimax with alpha-beta pruning and constraint satisfaction. Closed book, 90 minutes.",
+      "courseId": 4,
+      "dueDate": "2026-12-09",
+      "priority": "high",
+      "status": "completed",
+      "createdAt": "2026-11-20T09:00:00.000Z",
+      "updatedAt": "2026-12-09T11:30:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Lab 6 – k-Means Clustering",
+      "description": "Implement k-means from scratch, run it on the Iris dataset and plot the within-cluster sum of squares for k = 1…8.",
+      "courseId": 4,
+      "dueDate": "2026-12-27",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-12-12T13:10:00.000Z",
+      "updatedAt": "2026-12-12T14:25:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "SRS Document – Team Sync App",
+      "description": "Complete the use-case descriptions, non-functional requirements and traceability matrix for the team project’s software requirements specification.",
+      "courseId": 5,
+      "dueDate": "2026-12-17",
+      "priority": "high",
+      "status": "in_progress",
+      "createdAt": "2026-12-04T09:00:00.000Z",
+      "updatedAt": "2026-12-18T12:20:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Code Review – Pull Request #42",
+      "description": "Review the authentication module pull request: leave at least three comments on readability, error handling and test coverage.",
+      "courseId": 5,
+      "dueDate": "2026-12-23",
+      "priority": "low",
+      "status": "todo",
+      "createdAt": "2026-12-13T16:30:00.000Z",
+      "updatedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Sprint Retrospective Notes",
+      "description": "Summarize what went well, what slowed the team down and the three action items agreed for the next sprint.",
+      "courseId": 5,
+      "dueDate": "2026-12-12",
+      "priority": "low",
+      "status": "completed",
+      "createdAt": "2026-12-08T10:00:00.000Z",
+      "updatedAt": "2026-12-12T15:45:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Lab 4 – Socket Programming in Python",
+      "description": "Build a simple echo server and client with TCP sockets, then extend the server to handle three clients concurrently with threads.",
+      "courseId": 6,
+      "dueDate": "2026-12-24",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-12-10T14:45:00.000Z",
+      "updatedAt": "2026-12-15T09:50:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Packet Tracer – Static Routing Lab",
+      "description": "Configure three routers and four subnets in Cisco Packet Tracer, verify end-to-end connectivity and document the routing tables.",
+      "courseId": 6,
+      "dueDate": "2026-12-16",
+      "priority": "medium",
+      "status": "in_progress",
+      "createdAt": "2026-12-06T11:00:00.000Z",
+      "updatedAt": "2026-12-16T20:05:00.000Z"
+    }
+  ]
+}
